@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB.svg)](pyproject.toml)
-[![Verification](https://github.com/z5rcnws7bz-eng/aegis/actions/workflows/ci.yml/badge.svg)](https://github.com/z5rcnws7bz-eng/aegis/actions/workflows/ci.yml)
+[![Verification](https://github.com/jace-e-roman/aegis/actions/workflows/ci.yml/badge.svg)](https://github.com/jace-e-roman/aegis/actions/workflows/ci.yml)
 
 **Tests whether AI agents can be trusted with records that are incomplete, contradict each other or change over time.** Built by Jace E. Roman.
 

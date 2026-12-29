@@ -8,7 +8,7 @@ authors:
 version: "0.2.0-prefreeze"
 date-released: "2026-12-12"
 license: "MIT"
-repository-code: "https://github.com/z5rcnws7bz-eng/aegis"
+repository-code: "https://github.com/jace-e-roman/aegis"
 keywords:
   - "AI agent reliability"
   - "selective abstention"
