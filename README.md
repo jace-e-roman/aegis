@@ -4,6 +4,26 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB.svg)](pyproject.toml)
 [![Verification](https://github.com/z5rcnws7bz-eng/aegis/actions/workflows/ci.yml/badge.svg)](https://github.com/z5rcnws7bz-eng/aegis/actions/workflows/ci.yml)
 
+**Tests whether AI agents can be trusted with records that are incomplete, contradict each other or change over time.** Built by Jace E. Roman.
+
+| On 200 held-out synthetic scenarios | Agent alone | With structured evidence |
+|---|---:|---:|
+| Correct overall | 40.5% | **67.0%** |
+| Wrong answers given | 12 | **0** |
+| Scenarios answered instead of passed to a person | 35 | 56 |
+
+Same local model in both columns (Qwen3 4B, 4-bit). "Correct" includes passing a case to a person when the records can't settle it. Details are in the [manuscript](manuscript/manuscript.pdf).
+
+**Built with:** Python 3.12, Z3, FastAPI, Ollama, pytest, GitHub Actions
+
+```bash
+uv sync && uv run pytest    # 43 tests, no API key needed
+```
+
+---
+
+## Research details
+
 **Author:** Jace E. Roman (Temple University, Philadelphia, PA) — `jace@qevora.dev`, `jace.roman@temple.edu`  
 **Formal Research Title:** *Wartime Reliability and Assurance of Autonomous AI Agents Under Incomplete, Contradictory, and Time-Varying Operational Data*  
 **Pre-Freeze Manuscript:** [`manuscript/manuscript.pdf`](manuscript/manuscript.pdf) ([`manuscript/main.tex`](manuscript/main.tex))
